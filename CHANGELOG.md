@@ -1,5 +1,46 @@
 # Changelog
 
+## [v2.3.4](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.4)
+### XX/XX/2026
+
+**Improved:**
+* Preview cards have a title for screen readers
+* Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
+* The Canvas and Moodle examples point to the current courses
+
+## [v2.3.3](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.3)
+### 12/02/2026
+
+**Improved:**
+* The Continue where you left off link starts off, as students go by the week – uncomment its line in `docs/index.html` to turn it on
+
+## [v2.3.2](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.2)
+### 12/02/2026
+
+**Bugfix:**
+* The Edit this Page link works for Codeberg repositories too
+
+## [v2.3.1](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.1)
+### 12/01/2026
+
+**Bugfix:**
+* Headings that are links, such as card titles, no longer have an empty link in front of them for keyboard and screen reader users
+
+## [v2.3.0](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.0)
+### 12/01/2026
+
+**New:**
+* `announcement-card` style: add it to an announcement (`class="announcement announcement-card"`) for a calm, evenly spaced card with light-label headings and rounded date pills; plain announcements look as before
+
+**Improved:**
+* Sample course home: the This Week box uses `announcement-card`, with a rounded button
+
+## [v2.2.2](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.2.2)
+### 11/30/2026
+
+**Improved:**
+* README: four screenshots of the kit in light and dark, in a new screenshots folder
+
 ## [v2.2.1](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.2.1)
 ### 11/30/2026
 
