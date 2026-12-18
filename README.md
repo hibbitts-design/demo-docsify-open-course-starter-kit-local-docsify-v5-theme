@@ -75,6 +75,10 @@ Do you use GitLab? You can also use Docsify with [GitLab Pages](https://docsify.
 
 To remove the “Edit this Page” link on your Docsify site, restore the value of `gitLinkRepoURL` to `''`.
 
+To link each page to its Markdown instead, shown as plain text in the browser, change `var editThisPageLinkTo = 'edit';` to `'markdown'` and the link's text in `editThisPageLinkText`, such as to `'This page as Markdown (.md)'`. Enter your repository's URL as your browser shows it, starting with `https://github.com/` or `https://codeberg.org/`. After a page changes, GitHub can take a few minutes to show its latest Markdown.
+
+To have one link to your repository itself on every page instead, such as for an instructor to get to its files, change `var editThisPageLinkTo = 'edit';` to `'repo'` and the link's text in `editThisPageLinkText`, such as to 'Course files on GitHub'. The link shows a folder (📁) in place of the memo (📝).
+
 💻 Locally Editing Your Docsify Site Pages
 ---  
 
@@ -360,6 +364,8 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 </div>
 ```
 
+Add `<!-- {docsify-ignore} -->` after a card's title to keep it out of the sidebar's list of page headings.
+
 `card-list`
 
 ```html
@@ -464,6 +470,48 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
  ## [Second Guide](#)
 
  A longer description, trimmed to two lines so the cards stay a similar size.
+
+ </div>
+</div>
+```
+
+`card-titles-plain` (add to any card list to show each title in the text colour, underlined only on hover – the whole card stays one link)
+
+```html
+<div class="card-list card-titles-plain">
+ <div class="card">
+
+ ## [Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+```
+
+`card-icons-above` (add to any card list to put each title's icon on its own line above the title, a little larger – without it, the icon sits beside the title)
+
+```html
+<div class="card-list card-icons-above">
+ <div class="card">
+
+ ## [:fas fa-rocket: Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [:fas fa-book: Guides](#)
+
+ Publish your site and update it later.
 
  </div>
 </div>
